@@ -1,0 +1,2258 @@
+[
+  {
+    "id": "sh-01-ecru-linen-shirt",
+    "code": "SH-01",
+    "name": "Ecru Relaxed Linen Shirt",
+    "brand": "Zara",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-01-ecru-linen-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#EAE3D2",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "relaxed",
+    "fabric": "100% linen",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "smart-casual",
+      "brunch",
+      "travel",
+      "cafe",
+      "date"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Breathable coastal staple; rolls effortlessly to elbow."
+  },
+  {
+    "id": "sh-02-sage-linen-shirt",
+    "code": "SH-02",
+    "name": "Sage Green Linen Shirt",
+    "brand": "Marks & Spencer",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-02-sage-linen-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "sage",
+    "hex": "#7D8B74",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "linen blend",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "monsoon"
+    ],
+    "occasions": [
+      "casual",
+      "smart-casual",
+      "brunch",
+      "cafe",
+      "travel"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Muted botanical tone that cools down humid afternoons."
+  },
+  {
+    "id": "sh-03-sky-linen-shirt",
+    "code": "SH-03",
+    "name": "Sky Blue Linen Shirt",
+    "brand": "Uniqlo",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-03-sky-linen-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "blue",
+    "hex": "#8EB1CE",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "European flax linen",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "office",
+      "smart-casual",
+      "brunch",
+      "cafe",
+      "travel"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Easy daytime shirt with crisp drape in high heat."
+  },
+  {
+    "id": "sh-04-navy-linen-shirt",
+    "code": "SH-04",
+    "name": "Navy Linen-Blend Shirt",
+    "brand": "Uniqlo",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-04-navy-linen-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "navy",
+    "hex": "#1F2A44",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "cotton-linen",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "monsoon",
+      "all"
+    ],
+    "occasions": [
+      "smart-casual",
+      "date",
+      "dinner",
+      "cafe",
+      "office"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "High versatility across ecru, stone, and olive bottoms."
+  },
+  {
+    "id": "sh-05-white-oxford-shirt",
+    "code": "SH-05",
+    "name": "White Oxford Button-Down",
+    "brand": "Uniqlo",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-05-white-oxford-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "white",
+    "hex": "#F5F5F2",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "cotton oxford",
+    "formality": 4,
+    "seasons": [
+      "all"
+    ],
+    "occasions": [
+      "office",
+      "meeting",
+      "smart-casual",
+      "dinner",
+      "date"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Workhorse button-down under blazers or solo."
+  },
+  {
+    "id": "sh-06-olive-mandarin-shirt",
+    "code": "SH-06",
+    "name": "Olive Mandarin Collar Shirt",
+    "brand": "Fabindia",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-06-olive-mandarin-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "olive",
+    "hex": "#4D5A3D",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "regular",
+    "fabric": "breathable linen",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "smart-casual",
+      "dinner",
+      "cafe",
+      "date",
+      "casual"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Clean band collar bridges western casual and Indo-modern wear."
+  },
+  {
+    "id": "sh-07-burgundy-mandarin-shirt",
+    "code": "SH-07",
+    "name": "Burgundy Mandarin Collar Shirt",
+    "brand": "Andamen",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-07-burgundy-mandarin-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "burgundy",
+    "hex": "#5E2333",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "slim",
+    "fabric": "cotton twill",
+    "formality": 4,
+    "seasons": [
+      "all",
+      "winter"
+    ],
+    "occasions": [
+      "date",
+      "dinner",
+      "evening",
+      "party",
+      "smart-casual"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Evening anchor with sharp contrast against dark trousers."
+  },
+  {
+    "id": "sh-08-cream-cuban-shirt",
+    "code": "SH-08",
+    "name": "Cream Cuban Collar Shirt",
+    "brand": "Zara",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-08-cream-cuban-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#F0E9DA",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "relaxed",
+    "fabric": "viscose-linen",
+    "formality": 2,
+    "seasons": [
+      "summer",
+      "monsoon"
+    ],
+    "occasions": [
+      "cafe",
+      "brunch",
+      "travel",
+      "weekend",
+      "date",
+      "casual"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Open camp collar ideal for humid coastal weekends."
+  },
+  {
+    "id": "sh-09-black-cuban-shirt",
+    "code": "SH-09",
+    "name": "Black Camp Collar Shirt",
+    "brand": "Rare Rabbit",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-09-black-cuban-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "black",
+    "hex": "#1B1B1D",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "cotton-rayon",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "dinner",
+      "date",
+      "night",
+      "party",
+      "cafe"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Relaxed evening shirt with fluid drape."
+  },
+  {
+    "id": "sh-10-striped-poplin-shirt",
+    "code": "SH-10",
+    "name": "Blue Striped Poplin Shirt",
+    "brand": "Zara",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-10-striped-poplin-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "blue",
+    "hex": "#6E92B5",
+    "undertone": "cool",
+    "pattern": "striped",
+    "fit": "regular",
+    "fabric": "cotton poplin",
+    "formality": 4,
+    "seasons": [
+      "all",
+      "summer"
+    ],
+    "occasions": [
+      "office",
+      "meeting",
+      "smart-casual",
+      "brunch"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Crisp Bengal stripe lifts pleated trousers and raw denim."
+  },
+  {
+    "id": "sh-11-checked-overshirt",
+    "code": "SH-11",
+    "name": "Charcoal Checked Overshirt",
+    "brand": "Massimo Dutti",
+    "category": "shirts",
+    "slot": "outer",
+    "image": "/garments/shirts/sh-11-checked-overshirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "charcoal",
+    "hex": "#45474B",
+    "undertone": "neutral",
+    "pattern": "checked",
+    "fit": "relaxed",
+    "fabric": "brushed cotton flannel",
+    "formality": 2,
+    "seasons": [
+      "winter",
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "cafe",
+      "travel",
+      "weekend",
+      "evening"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Easy mid-layer over heavyweight tees on breezy evenings."
+  },
+  {
+    "id": "sh-12-black-formal-poplin",
+    "code": "SH-12",
+    "name": "Black Formal Poplin Shirt",
+    "brand": "Van Heusen",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-12-black-formal-poplin.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "black",
+    "hex": "#161618",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "slim",
+    "fabric": "cotton poplin",
+    "formality": 5,
+    "seasons": [
+      "all"
+    ],
+    "occasions": [
+      "formal",
+      "reception",
+      "cocktail",
+      "dinner",
+      "office",
+      "date"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Sharp satin-finish black dress shirt for receptions and nights out."
+  },
+  {
+    "id": "sh-13-chambray-shirt",
+    "code": "SH-13",
+    "name": "Indigo Chambray Shirt",
+    "brand": "Levi's",
+    "category": "shirts",
+    "slot": "top",
+    "image": "/garments/shirts/sh-13-chambray-shirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "blue",
+    "hex": "#4E6A85",
+    "undertone": "cool",
+    "pattern": "textured",
+    "fit": "regular",
+    "fabric": "cotton chambray",
+    "formality": 2,
+    "seasons": [
+      "all",
+      "monsoon"
+    ],
+    "occasions": [
+      "casual",
+      "weekend",
+      "travel",
+      "cafe"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Lighter than denim with subtle slub texture."
+  },
+  {
+    "id": "tp-01-charcoal-heavy-tee",
+    "code": "TP-01",
+    "name": "Charcoal Heavyweight Tee",
+    "brand": "Uniqlo U",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-01-charcoal-heavy-tee.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "charcoal",
+    "hex": "#3B3D42",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "oversized",
+    "fabric": "heavy cotton jersey",
+    "formality": 1,
+    "seasons": [
+      "all",
+      "monsoon"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "weekend",
+      "cafe",
+      "travel",
+      "movie"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Boxy drop-shoulder drape anchors wide denim and cargos."
+  },
+  {
+    "id": "tp-02-bone-heavy-tee",
+    "code": "TP-02",
+    "name": "Bone Heavyweight Oversized Tee",
+    "brand": "Uniqlo U",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-02-bone-heavy-tee.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#E7E0D3",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "oversized",
+    "fabric": "heavy cotton jersey",
+    "formality": 1,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "weekend",
+      "cafe",
+      "travel"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Clean off-white base layer under jackets and overshirts."
+  },
+  {
+    "id": "tp-03-olive-washed-tee",
+    "code": "TP-03",
+    "name": "Washed Olive Heavyweight Tee",
+    "brand": "H&M",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-03-olive-washed-tee.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "olive",
+    "hex": "#54604B",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "oversized",
+    "fabric": "heavy cotton jersey",
+    "formality": 1,
+    "seasons": [
+      "all",
+      "monsoon"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "weekend",
+      "cafe",
+      "travel"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Pairs effortlessly with ecru linen trousers or raw denim."
+  },
+  {
+    "id": "tp-04-cream-knit-polo",
+    "code": "TP-04",
+    "name": "Cream Ribbed Knit Polo",
+    "brand": "Selected Homme",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-04-cream-knit-polo.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#EFE6D5",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "slim",
+    "fabric": "breathable cotton knit",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "smart-casual",
+      "date",
+      "brunch",
+      "cafe",
+      "dinner"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Elevated smart-casual staple with open johnny collar feel."
+  },
+  {
+    "id": "tp-05-espresso-knit-polo",
+    "code": "TP-05",
+    "name": "Espresso Knit Polo",
+    "brand": "Rare Rabbit",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-05-espresso-knit-polo.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "brown",
+    "hex": "#4B3529",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "slim",
+    "fabric": "mercerized cotton knit",
+    "formality": 3,
+    "seasons": [
+      "all",
+      "winter"
+    ],
+    "occasions": [
+      "date",
+      "dinner",
+      "smart-casual",
+      "cafe",
+      "evening"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Rich dark brown adds depth without harshness of black."
+  },
+  {
+    "id": "tp-06-rust-knit-polo",
+    "code": "TP-06",
+    "name": "Rust Knitted Polo",
+    "brand": "Massimo Dutti",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-06-rust-knit-polo.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "rust",
+    "hex": "#A54D2E",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "slim",
+    "fabric": "fine cotton knit",
+    "formality": 3,
+    "seasons": [
+      "all",
+      "summer"
+    ],
+    "occasions": [
+      "date",
+      "brunch",
+      "smart-casual",
+      "dinner",
+      "cafe"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Terracotta accent shines with cream, stone, and navy trousers."
+  },
+  {
+    "id": "tp-07-navy-pique-polo",
+    "code": "TP-07",
+    "name": "Navy Cotton Pique Polo",
+    "brand": "Lacoste",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-07-navy-pique-polo.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "navy",
+    "hex": "#1D2840",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "cotton pique",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "smart-casual",
+      "office",
+      "casual",
+      "brunch",
+      "travel"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Classic breathable weave for humid office Fridays."
+  },
+  {
+    "id": "tp-08-forest-pique-polo",
+    "code": "TP-08",
+    "name": "Forest Green Pique Polo",
+    "brand": "Ralph Lauren",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-08-forest-pique-polo.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "emerald",
+    "hex": "#1E4332",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "slim",
+    "fabric": "cotton pique",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "smart-casual",
+      "cafe",
+      "date",
+      "casual",
+      "brunch"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Refined deep green that anchors beige and charcoal equally."
+  },
+  {
+    "id": "tp-09-ecru-waffle-henley",
+    "code": "TP-09",
+    "name": "Ecru Waffle Knit Henley",
+    "brand": "Muji",
+    "category": "tshirts",
+    "slot": "top",
+    "image": "/garments/tshirts/tp-09-ecru-waffle-henley.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#ECE6D8",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "regular",
+    "fabric": "waffle cotton",
+    "formality": 2,
+    "seasons": [
+      "winter",
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "cafe",
+      "evening",
+      "travel",
+      "weekend"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Textured standalone or layering top for Bengaluru/Delhi evenings."
+  },
+  {
+    "id": "et-01-ivory-chikankari-kurta",
+    "code": "ET-01",
+    "name": "Ivory Chikankari Kurta",
+    "brand": "Fabindia",
+    "category": "ethnic",
+    "slot": "top",
+    "ethnicRole": "kurta",
+    "image": "/garments/ethnic/et-01-ivory-chikankari-kurta.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#F4F0E6",
+    "undertone": "warm",
+    "pattern": "embroidered",
+    "fit": "regular",
+    "fabric": "handloom cotton",
+    "formality": 4,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "festive",
+      "wedding",
+      "puja",
+      "ethnic",
+      "family",
+      "diwali"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Timeless Lucknowi chikankari; pairs with Nehru jackets, aligarhi pajama, or mundu."
+  },
+  {
+    "id": "et-02-sage-chikankari-kurta",
+    "code": "ET-02",
+    "name": "Sage Chikankari Kurta",
+    "brand": "Manyavar",
+    "category": "ethnic",
+    "slot": "top",
+    "ethnicRole": "kurta",
+    "image": "/garments/ethnic/et-02-sage-chikankari-kurta.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "sage",
+    "hex": "#92A089",
+    "undertone": "neutral",
+    "pattern": "embroidered",
+    "fit": "regular",
+    "fabric": "cotton chanderi",
+    "formality": 4,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "festive",
+      "wedding",
+      "mehendi",
+      "ethnic",
+      "family"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Soft daytime ethnic tone made for sunlit mehendi and haldi functions."
+  },
+  {
+    "id": "et-03-rust-silk-kurta",
+    "code": "ET-03",
+    "name": "Rust Cotton-Silk Festive Kurta",
+    "brand": "Tasva",
+    "category": "ethnic",
+    "slot": "top",
+    "ethnicRole": "kurta",
+    "image": "/garments/ethnic/et-03-rust-silk-kurta.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "rust",
+    "hex": "#A94F2F",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "cotton-silk",
+    "formality": 5,
+    "seasons": [
+      "winter",
+      "all"
+    ],
+    "occasions": [
+      "festive",
+      "wedding",
+      "sangeet",
+      "diwali",
+      "ethnic",
+      "reception"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Subtle sheen suited to evening weddings and Diwali gatherings."
+  },
+  {
+    "id": "et-04-navy-raw-silk-kurta",
+    "code": "ET-04",
+    "name": "Navy Raw Silk Kurta",
+    "brand": "Raymond Ethnix",
+    "category": "ethnic",
+    "slot": "top",
+    "ethnicRole": "kurta",
+    "image": "/garments/ethnic/et-04-navy-raw-silk-kurta.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "navy",
+    "hex": "#1B253E",
+    "undertone": "cool",
+    "pattern": "textured",
+    "fit": "regular",
+    "fabric": "raw silk",
+    "formality": 5,
+    "seasons": [
+      "winter",
+      "all"
+    ],
+    "occasions": [
+      "wedding",
+      "reception",
+      "sangeet",
+      "festive",
+      "ethnic",
+      "dinner"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Regal night-wedding base under ivory bandhgala or solo."
+  },
+  {
+    "id": "et-05-ecru-short-linen-kurta",
+    "code": "ET-05",
+    "name": "Ecru Short Linen Kurta",
+    "brand": "Nicobar",
+    "category": "ethnic",
+    "slot": "top",
+    "ethnicRole": "short-kurta",
+    "image": "/garments/ethnic/et-05-ecru-short-linen-kurta.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#EFE9DC",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "relaxed",
+    "fabric": "handspun linen",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "festive",
+      "puja",
+      "ethnic",
+      "brunch",
+      "travel"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Bridges relaxed ethnic and everyday wear with linen trousers or jeans."
+  },
+  {
+    "id": "et-06-navy-nehru-jacket",
+    "code": "ET-06",
+    "name": "Taupe Textured Nehru Jacket",
+    "brand": "Raymond Ethnix",
+    "category": "ethnic",
+    "slot": "outer",
+    "ethnicRole": "nehru",
+    "image": "/garments/ethnic/et-06-navy-nehru-jacket.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "beige",
+    "hex": "#8A8076",
+    "undertone": "cool",
+    "pattern": "textured",
+    "fit": "tailored",
+    "fabric": "silk blend",
+    "formality": 5,
+    "seasons": [
+      "all",
+      "winter"
+    ],
+    "occasions": [
+      "wedding",
+      "festive",
+      "sangeet",
+      "reception",
+      "ethnic",
+      "diwali"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Layer sharply over ivory chikankari kurta."
+  },
+  {
+    "id": "et-07-ivory-bandhgala-jacket",
+    "code": "ET-07",
+    "name": "Ivory Bandhgala Jacket",
+    "brand": "Tasva",
+    "category": "ethnic",
+    "slot": "outer",
+    "ethnicRole": "bandhgala",
+    "image": "/garments/ethnic/et-07-ivory-bandhgala-jacket.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#EFE9DA",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "tailored",
+    "fabric": "jacquard silk blend",
+    "formality": 5,
+    "seasons": [
+      "winter",
+      "all"
+    ],
+    "occasions": [
+      "wedding",
+      "reception",
+      "festive",
+      "ethnic",
+      "formal"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Statement ceremonial jacket over navy or ivory ethnic sets."
+  },
+  {
+    "id": "et-08-emerald-nehru-jacket",
+    "code": "ET-08",
+    "name": "Bottle Green Nehru Jacket",
+    "brand": "Manyavar",
+    "category": "ethnic",
+    "slot": "outer",
+    "ethnicRole": "nehru",
+    "image": "/garments/ethnic/et-08-emerald-nehru-jacket.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "emerald",
+    "hex": "#1B4332",
+    "undertone": "neutral",
+    "pattern": "textured",
+    "fit": "tailored",
+    "fabric": "raw silk",
+    "formality": 5,
+    "seasons": [
+      "winter",
+      "all"
+    ],
+    "occasions": [
+      "wedding",
+      "sangeet",
+      "festive",
+      "diwali",
+      "ethnic"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Rich jewel-toned bundi for winter evening celebrations."
+  },
+  {
+    "id": "et-09-kasavu-mundu",
+    "code": "ET-09",
+    "name": "White Kasavu Mundu",
+    "brand": "Ramraj Cotton",
+    "category": "ethnic",
+    "slot": "bottom",
+    "ethnicRole": "mundu",
+    "image": "/garments/ethnic/et-09-kasavu-mundu.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "white",
+    "hex": "#F7F5EE",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "handloom cotton kasavu",
+    "formality": 4,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "festive",
+      "wedding",
+      "onam",
+      "temple",
+      "puja",
+      "ethnic",
+      "family"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Traditional South Indian gold-bordered dhoti; best with kurta or crisp shirt + Kolhapuri."
+  },
+  {
+    "id": "et-10-ivory-aligarhi-pajama",
+    "code": "ET-10",
+    "name": "Ivory Aligarhi Pajama",
+    "brand": "Fabindia",
+    "category": "ethnic",
+    "slot": "bottom",
+    "ethnicRole": "pajama",
+    "image": "/garments/ethnic/et-10-ivory-aligarhi-pajama.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#F3EEE2",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "cotton-silk",
+    "formality": 4,
+    "seasons": [
+      "all",
+      "summer"
+    ],
+    "occasions": [
+      "festive",
+      "wedding",
+      "sangeet",
+      "puja",
+      "diwali",
+      "ethnic",
+      "family"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Clean tapered straight ethnic trouser for every kurta in the rack."
+  },
+  {
+    "id": "bt-01-charcoal-pleated-trouser",
+    "code": "BT-01",
+    "name": "Charcoal Pleated Wide Trousers",
+    "brand": "Uniqlo",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-01-charcoal-pleated-trouser.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "charcoal",
+    "hex": "#3B3E44",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "wide",
+    "fabric": "polyester-viscose twill",
+    "formality": 4,
+    "seasons": [
+      "all",
+      "winter"
+    ],
+    "occasions": [
+      "office",
+      "smart-casual",
+      "dinner",
+      "date",
+      "meeting"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Fluid drape dresses up tees or anchors oxfords and loafers."
+  },
+  {
+    "id": "bt-02-taupe-pleated-trouser",
+    "code": "BT-02",
+    "name": "Taupe Wide Pleated Trousers",
+    "brand": "Zara",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-02-taupe-pleated-trouser.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "beige",
+    "hex": "#9E9282",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "wide",
+    "fabric": "viscose blend",
+    "formality": 4,
+    "seasons": [
+      "all",
+      "summer"
+    ],
+    "occasions": [
+      "smart-casual",
+      "office",
+      "brunch",
+      "date",
+      "dinner"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Warm neutral trouser that pairs seamlessly with black, espresso, and navy."
+  },
+  {
+    "id": "bt-03-black-tailored-trouser",
+    "code": "BT-03",
+    "name": "Black Tailored Trousers",
+    "brand": "Mango Man",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-03-black-tailored-trouser.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "black",
+    "hex": "#18181A",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "tailored",
+    "fabric": "wool blend",
+    "formality": 5,
+    "seasons": [
+      "all",
+      "winter"
+    ],
+    "occasions": [
+      "formal",
+      "reception",
+      "office",
+      "dinner",
+      "date",
+      "cocktail"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Clean straight formal cut made for loafers, Chelsea boots, and blazers."
+  },
+  {
+    "id": "bt-04-stone-relaxed-chino",
+    "code": "BT-04",
+    "name": "Stone Relaxed Chinos",
+    "brand": "Marks & Spencer",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-04-stone-relaxed-chino.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "beige",
+    "hex": "#CEC3B0",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "cotton twill",
+    "formality": 3,
+    "seasons": [
+      "all",
+      "summer"
+    ],
+    "occasions": [
+      "smart-casual",
+      "office",
+      "casual",
+      "brunch",
+      "travel",
+      "cafe"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Light ankle-skimming cotton twill that handles busy commutes."
+  },
+  {
+    "id": "bt-05-olive-relaxed-chino",
+    "code": "BT-05",
+    "name": "Olive Relaxed Chinos",
+    "brand": "Muji",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-05-olive-relaxed-chino.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "olive",
+    "hex": "#4E573E",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "organic cotton twill",
+    "formality": 3,
+    "seasons": [
+      "all",
+      "monsoon"
+    ],
+    "occasions": [
+      "smart-casual",
+      "casual",
+      "weekend",
+      "travel",
+      "cafe"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Earthy neutral base under white, cream, black, and chambray."
+  },
+  {
+    "id": "bt-06-navy-relaxed-chino",
+    "code": "BT-06",
+    "name": "Navy Relaxed Chinos",
+    "brand": "Ralph Lauren",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-06-navy-relaxed-chino.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "navy",
+    "hex": "#1F2940",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "cotton twill",
+    "formality": 3,
+    "seasons": [
+      "all",
+      "monsoon"
+    ],
+    "occasions": [
+      "office",
+      "smart-casual",
+      "casual",
+      "travel",
+      "dinner"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Monsoon-friendly dark bottom for everyday commutes."
+  },
+  {
+    "id": "bt-07-raw-indigo-denim",
+    "code": "BT-07",
+    "name": "Raw Indigo Straight Denim",
+    "brand": "Levi's",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-07-raw-indigo-denim.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "navy",
+    "hex": "#212F4A",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "selvedge denim",
+    "formality": 2,
+    "seasons": [
+      "all",
+      "winter",
+      "monsoon"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "cafe",
+      "weekend",
+      "travel",
+      "smart-casual"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Classic dark straight leg pairs with Sambas, Killshots, or loafers."
+  },
+  {
+    "id": "bt-08-light-wash-baggy-denim",
+    "code": "BT-08",
+    "name": "Washed Black Baggy Denim",
+    "brand": "Zara",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-08-light-wash-baggy-denim.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "black",
+    "hex": "#1E1E21",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "baggy",
+    "fabric": "100% cotton denim",
+    "formality": 1,
+    "seasons": [
+      "all",
+      "summer"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "weekend",
+      "cafe",
+      "movie"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Relaxed streetwear staple \u2014 watch long hems during heavy rain."
+  },
+  {
+    "id": "bt-09-ecru-linen-drawstring",
+    "code": "BT-09",
+    "name": "Ecru Linen Drawstring Trousers",
+    "brand": "Nicobar",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-09-ecru-linen-drawstring.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#E7DFCE",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "relaxed",
+    "fabric": "linen blend",
+    "formality": 2,
+    "seasons": [
+      "summer"
+    ],
+    "occasions": [
+      "casual",
+      "travel",
+      "cafe",
+      "brunch",
+      "weekend",
+      "beach"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Peak Indian summer trouser; skip on rainy commutes."
+  },
+  {
+    "id": "bt-10-navy-linen-drawstring",
+    "code": "BT-10",
+    "name": "Navy Linen Drawstring Trousers",
+    "brand": "Uniqlo",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-10-navy-linen-drawstring.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "navy",
+    "hex": "#212D45",
+    "undertone": "cool",
+    "pattern": "textured",
+    "fit": "relaxed",
+    "fabric": "linen blend",
+    "formality": 2,
+    "seasons": [
+      "summer",
+      "monsoon"
+    ],
+    "occasions": [
+      "casual",
+      "travel",
+      "cafe",
+      "weekend",
+      "brunch"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Airy easy-waist trouser for humid coastal cities."
+  },
+  {
+    "id": "bt-11-olive-utility-cargo",
+    "code": "BT-11",
+    "name": "Olive Utility Cargo Pants",
+    "brand": "Uniqlo",
+    "category": "bottoms",
+    "slot": "bottom",
+    "image": "/garments/bottoms/bt-11-olive-utility-cargo.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "olive",
+    "hex": "#4B563E",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "wide",
+    "fabric": "cotton ripstop",
+    "formality": 1,
+    "seasons": [
+      "all",
+      "monsoon"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "travel",
+      "weekend",
+      "movie"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Quick-drying ripstop ideal for monsoon travel and sneaker fits."
+  },
+  {
+    "id": "ow-01-indigo-trucker-jacket",
+    "code": "OW-01",
+    "name": "Charcoal Denim Trucker Jacket",
+    "brand": "Levi's",
+    "category": "outerwear",
+    "slot": "outer",
+    "image": "/garments/outerwear/ow-01-indigo-trucker-jacket.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "charcoal",
+    "hex": "#2F3238",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "cotton denim",
+    "formality": 2,
+    "seasons": [
+      "winter",
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "travel",
+      "evening",
+      "weekend"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Classic outer layer for Bengaluru and Delhi evenings."
+  },
+  {
+    "id": "ow-02-olive-harrington-jacket",
+    "code": "OW-02",
+    "name": "Olive Minimal Harrington Jacket",
+    "brand": "Uniqlo",
+    "category": "outerwear",
+    "slot": "outer",
+    "image": "/garments/outerwear/ow-02-olive-harrington-jacket.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "olive",
+    "hex": "#4E5743",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "water-repellent cotton twill",
+    "formality": 3,
+    "seasons": [
+      "winter",
+      "monsoon",
+      "all"
+    ],
+    "occasions": [
+      "smart-casual",
+      "casual",
+      "evening",
+      "travel",
+      "cafe"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Clean cropped blouson pairs over tees or oxford shirts."
+  },
+  {
+    "id": "ow-03-navy-unstructured-blazer",
+    "code": "OW-03",
+    "name": "Navy Unstructured Blazer",
+    "brand": "Massimo Dutti",
+    "category": "outerwear",
+    "slot": "outer",
+    "image": "/garments/outerwear/ow-03-navy-unstructured-blazer.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "navy",
+    "hex": "#1B263F",
+    "undertone": "cool",
+    "pattern": "textured",
+    "fit": "tailored",
+    "fabric": "linen-cotton blend",
+    "formality": 4,
+    "seasons": [
+      "all",
+      "winter"
+    ],
+    "occasions": [
+      "office",
+      "meeting",
+      "smart-casual",
+      "dinner",
+      "formal",
+      "date"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Unlined shoulder drape keeps blazers breathable in India."
+  },
+  {
+    "id": "ow-04-tan-suede-overshirt",
+    "code": "OW-04",
+    "name": "Tan Suede Overshirt",
+    "brand": "Mango Man",
+    "category": "outerwear",
+    "slot": "outer",
+    "image": "/garments/outerwear/ow-04-tan-suede-overshirt.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "brown",
+    "hex": "#8B5E3C",
+    "undertone": "warm",
+    "pattern": "textured",
+    "fit": "regular",
+    "fabric": "faux suede",
+    "formality": 3,
+    "seasons": [
+      "winter"
+    ],
+    "occasions": [
+      "date",
+      "dinner",
+      "smart-casual",
+      "evening",
+      "weekend"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Rich texture for dry winter evenings; keep clear of monsoon rain."
+  },
+  {
+    "id": "ow-05-black-rain-shell",
+    "code": "OW-05",
+    "name": "Black Matte Rain Shell",
+    "brand": "Rains",
+    "category": "outerwear",
+    "slot": "outer",
+    "image": "/garments/outerwear/ow-05-black-rain-shell.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "black",
+    "hex": "#1B1B1E",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "waterproof polyurethane shell",
+    "formality": 2,
+    "seasons": [
+      "monsoon",
+      "winter"
+    ],
+    "occasions": [
+      "monsoon",
+      "commute",
+      "travel",
+      "casual",
+      "streetwear"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Minimal monsoon defense for Mumbai and Kochi downpours."
+  },
+  {
+    "id": "fw-01-nike-af1-white",
+    "code": "FW-01",
+    "name": "Nike Air Force 1 '07 White",
+    "brand": "Nike",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-01-nike-af1-white.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "white",
+    "hex": "#F4F4F2",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "smooth leather",
+    "formality": 2,
+    "seasons": [
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "weekend",
+      "cafe",
+      "travel",
+      "movie"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Wipe-clean leather icon; best kept for dry commutes to stay crisp."
+  },
+  {
+    "id": "fw-02-nike-dunk-low-panda",
+    "code": "FW-02",
+    "name": "Nike Dunk Low Black/White",
+    "brand": "Nike",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-02-nike-dunk-low-panda.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "black",
+    "hex": "#1C1C1E",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "coated leather",
+    "formality": 2,
+    "seasons": [
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "weekend",
+      "cafe",
+      "movie"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Easy contrast pair for baggy denim, cargos, and oversized tees."
+  },
+  {
+    "id": "fw-03-nike-killshot-2",
+    "code": "FW-03",
+    "name": "Nike Killshot 2 Sail/Navy",
+    "brand": "Nike",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-03-nike-killshot-2.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#EDE8DC",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "slim",
+    "fabric": "leather & suede trim",
+    "formality": 2,
+    "seasons": [
+      "all",
+      "summer"
+    ],
+    "occasions": [
+      "smart-casual",
+      "casual",
+      "cafe",
+      "brunch",
+      "travel",
+      "date"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Low-profile gum sole dresses up chinos and relaxed denim cleanly."
+  },
+  {
+    "id": "fw-04-adidas-samba-og",
+    "code": "FW-04",
+    "name": "Adidas Samba OG White/Black",
+    "brand": "Adidas",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-04-adidas-samba-og.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "white",
+    "hex": "#F1F1EE",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "slim",
+    "fabric": "full-grain leather & suede",
+    "formality": 2,
+    "seasons": [
+      "all"
+    ],
+    "occasions": [
+      "smart-casual",
+      "casual",
+      "streetwear",
+      "cafe",
+      "date",
+      "travel"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Slim retro silhouette pairs sharply with wide pleated trousers."
+  },
+  {
+    "id": "fw-05-adidas-stan-smith",
+    "code": "FW-05",
+    "name": "Adidas Stan Smith White/Green",
+    "brand": "Adidas",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-05-adidas-stan-smith.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "white",
+    "hex": "#F4F5F2",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "smooth coated leather",
+    "formality": 3,
+    "seasons": [
+      "all",
+      "monsoon"
+    ],
+    "occasions": [
+      "smart-casual",
+      "office",
+      "casual",
+      "brunch",
+      "travel"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Minimal wipe-clean leather court sneaker; safe on light drizzle days."
+  },
+  {
+    "id": "fw-06-nb-574-grey",
+    "code": "FW-06",
+    "name": "New Balance 574 Core Grey",
+    "brand": "New Balance",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-06-nb-574-grey.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "charcoal",
+    "hex": "#7D8085",
+    "undertone": "neutral",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "suede & mesh",
+    "formality": 1,
+    "seasons": [
+      "all",
+      "winter"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "travel",
+      "weekend",
+      "airport",
+      "walk"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "All-day walking comfort for airports and city errands."
+  },
+  {
+    "id": "fw-07-puma-palermo-green",
+    "code": "FW-07",
+    "name": "Puma Palermo Vintage Green",
+    "brand": "Puma",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-07-puma-palermo-green.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "olive",
+    "hex": "#3B5942",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "slim",
+    "fabric": "suede & leather",
+    "formality": 2,
+    "seasons": [
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "streetwear",
+      "cafe",
+      "weekend",
+      "brunch"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Gum-sole pop of green grounds cream, stone, and indigo outfits."
+  },
+  {
+    "id": "fw-08-birkenstock-boston-taupe",
+    "code": "FW-08",
+    "name": "Birkenstock Boston Taupe Suede",
+    "brand": "Birkenstock",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-08-birkenstock-boston-taupe.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "beige",
+    "hex": "#B7A793",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "relaxed",
+    "fabric": "suede & cork footbed",
+    "formality": 1,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "casual",
+      "cafe",
+      "weekend",
+      "travel",
+      "airport"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": true,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Relaxed linen pairing; avoid puddles due to suede and cork."
+  },
+  {
+    "id": "fw-09-espresso-penny-loafer",
+    "code": "FW-09",
+    "name": "Dark Espresso Leather Penny Loafers",
+    "brand": "Massimo Dutti",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-09-espresso-penny-loafer.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "brown",
+    "hex": "#452D22",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "slim",
+    "fabric": "smooth calfskin leather",
+    "formality": 4,
+    "seasons": [
+      "all",
+      "monsoon",
+      "winter"
+    ],
+    "occasions": [
+      "office",
+      "smart-casual",
+      "dinner",
+      "date",
+      "formal",
+      "meeting"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Wipe-clean smart-casual bridge from pleated trousers to linen."
+  },
+  {
+    "id": "fw-10-black-chelsea-boot",
+    "code": "FW-10",
+    "name": "Black Leather Chelsea Boots",
+    "brand": "Clarks",
+    "category": "shoes",
+    "slot": "shoes",
+    "image": "/garments/shoes/fw-10-black-chelsea-boot.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "black",
+    "hex": "#19191B",
+    "undertone": "cool",
+    "pattern": "solid",
+    "fit": "slim",
+    "fabric": "full-grain leather",
+    "formality": 4,
+    "seasons": [
+      "winter",
+      "all",
+      "monsoon"
+    ],
+    "occasions": [
+      "dinner",
+      "date",
+      "formal",
+      "evening",
+      "reception",
+      "cocktail",
+      "office"
+    ],
+    "weatherSafe": {
+      "hot": false,
+      "cool": true,
+      "rain": true
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Sharp ankle profile for tailored trousers and winter evening layers."
+  },
+  {
+    "id": "fw-11-tan-kolhapuri-chappal",
+    "code": "FW-11",
+    "name": "Classic Tan Leather Kolhapuri",
+    "brand": "Korakari",
+    "category": "shoes",
+    "slot": "shoes",
+    "ethnicRole": "footwear",
+    "image": "/garments/shoes/fw-11-tan-kolhapuri-chappal.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "brown",
+    "hex": "#8A5631",
+    "undertone": "warm",
+    "pattern": "solid",
+    "fit": "regular",
+    "fabric": "vegetable-tanned leather",
+    "formality": 3,
+    "seasons": [
+      "summer",
+      "all"
+    ],
+    "occasions": [
+      "ethnic",
+      "festive",
+      "puja",
+      "onam",
+      "temple",
+      "family",
+      "casual",
+      "mehendi"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Authentic partner for kurtas, short kurtas, and kasavu mundu."
+  },
+  {
+    "id": "fw-12-ivory-leather-mojari",
+    "code": "FW-12",
+    "name": "Ivory Festive Leather Mojari",
+    "brand": "Tasva",
+    "category": "shoes",
+    "slot": "shoes",
+    "ethnicRole": "footwear",
+    "image": "/garments/shoes/fw-12-ivory-leather-mojari.jpg",
+    "imageStatus": "studio",
+    "colorFamily": "cream",
+    "hex": "#EFE7D6",
+    "undertone": "warm",
+    "pattern": "embroidered",
+    "fit": "slim",
+    "fabric": "embroidered silk-leather",
+    "formality": 5,
+    "seasons": [
+      "all",
+      "winter"
+    ],
+    "occasions": [
+      "wedding",
+      "reception",
+      "sangeet",
+      "festive",
+      "diwali",
+      "ethnic"
+    ],
+    "weatherSafe": {
+      "hot": true,
+      "cool": true,
+      "rain": false
+    },
+    "twoWheelerSafe": false,
+    "status": "available",
+    "wearCount": 0,
+    "notes": "Dress footwear built specifically for festive kurtas and bandhgalas."
+  }
+]

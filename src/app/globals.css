@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-canvas: #ffffff;
+  --color-canvas-deep: #f5f5f5;
+  --color-stage: #ffffff;
+  --color-ink: #111111;
+  --color-ink-secondary: #595959;
+  --color-ink-muted: #6e6e6e;
+  --color-hairline: #ececec;
+  --color-hairline-strong: #d4d4d4;
+  --color-forest: #111111;
+  --color-forest-soft: #f2f2f2;
+  --color-ochre: #8a5311;
+  --color-ochre-soft: #faf3e8;
+  --color-oxblood: #8c2626;
+  --color-oxblood-soft: #f9eded;
+
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: light;
+}
+
+html,
+body {
+  background-color: #ffffff;
+  color: #111111;
+  font-family: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: #111111;
+  color: #ffffff;
+}
+
+input,
+textarea {
+  caret-color: #111111;
+}
+
+a {
+  text-underline-offset: 4px;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #dddddd;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #bbbbbb;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
