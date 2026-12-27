@@ -17,6 +17,8 @@ Thumbs.db
 *.pem
 *.log
 *.tmp
+# local brag render workspace
+/brag-output/
 /scratch/
 
 # debug
